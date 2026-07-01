@@ -1,0 +1,8 @@
+
+streamlit
+opencv-python
+numpy
+Pillow
+matplotlib
+plotly
+scikit-image
